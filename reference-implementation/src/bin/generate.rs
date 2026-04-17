@@ -14,6 +14,7 @@ fn generate_test_vectors() -> TestVectors {
     // Hybrid KEMs
     vectors.push(TestVector::new::<MlKem768P256, HkdfSha256, Aes128Gcm>());
     vectors.push(TestVector::new::<MlKem768X25519, HkdfSha256, ChaChaPoly>());
+    vectors.push(TestVector::new::<MlKem768X25519, HkdfSha256, Aes256Gcm>());
     vectors.push(TestVector::new::<MlKem1024P384, HkdfSha384, Aes256Gcm>());
 
     // Single-stage KDFs
